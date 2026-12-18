@@ -1,0 +1,2 @@
+# yougotit
+voice standby commands
